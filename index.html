@@ -1,11 +1,40 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-</head>
-<body>
-  
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SmartAgenda</title>
+    <script src="js/agenda.js" defer></script>
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <header>
+      <h1>SmartAgenda</h1>
+      <p id="date"></p>
+    </header>
+    <section id="welcome">
+      <label for="welcome">Bienvenida</label>
+      <br />
+      <input type="text" id="welcomeNameInput" placeholder="Introduce tu nombre" />
+      <button id="welcomeButton">Aceptar</button>
+    </section>
+    <section id="registerEvent">
+      <label for="event">Nuevo acontecimiento</label>
+      <br />
+      <input type="text" id="eventRegisterNameInput" placeholder="Nombre del acontecimiento" />
+      <br />
+      <input type="date" id="eventRegisterDateInput" placeholder="Fecha" />
+      <select name="eventRegisterCategoryInput" id="eventRegisterCategoryInput">
+        <option value="" disabled selected>Categoría</option>
+      </select>
+      <br />
+      <button id="eventRegisterButton">Registrar acontecimiento</button>
+    </section>
+    <section id="events">
+      <button id="eventsButton">Consultar próximo acontecimiento</button>
+    </section>
+    <section id="navData">
+      <h1>Información del navegador</h1>
+    </section>
+  </body>
 </html>
